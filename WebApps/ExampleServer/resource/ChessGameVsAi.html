@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example Server - AI Game</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        #board {
+            display: grid;
+            grid-template-columns: repeat(15, 40px);
+            grid-template-rows: repeat(15, 40px);
+            gap: 1px;
+            background-color: #8B4513;
+            margin: 20px auto;
+            width: 600px;
+            height: 600px;
+        }
+        .cell {
+            background-color: #DEB887;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+        .cell:hover {
+            background-color: #D2B48C;
+        }
+        .black {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background-color: black;
+        }
+        .white {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background-color: white;
+            border: 1px solid #333;
+        }
+        .status {
+            text-align: center;
+            margin: 20px 0;
+            font-size: 18px;
+        }
+        button {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Example Server - AI Game</h1>
+        <div class="status" id="status">Your turn</div>
+        <div id="board"></div>
+        <button onclick="restartGame()">Restart Game</button>
+    </div>
+    <script>
+        const boardSize = 15;
+        let board = Array(boardSize).fill().map(() => Array(boardSize).fill(0));
+        let currentPlayer = 1; // 1 for player, 2 for AI
+        
+        function initBoard() {
+            const boardElement = document.getElementById('board');
+            boardElement.innerHTML = '';
+            
+            for (let y = 0; y < boardSize; y++) {
+                for (let x = 0; x < boardSize; x++) {
+                    const cell = document.createElement('div');
+                    cell.classList.add('cell');
+                    cell.dataset.x = x;
+                    cell.dataset.y = y;
+                    cell.addEventListener('click', () => handleCellClick(x, y));
+                    boardElement.appendChild(cell);
+                }
+            }
+        }
+        
+        function handleCellClick(x, y) {
+            if (board[y][x] === 0 && currentPlayer === 1) {
+                board[y][x] = 1;
+                updateBoard();
+                currentPlayer = 2;
+                document.getElementById('status').textContent = 'AI thinking...';
+                
+                // Send move to server
+                fetch('/aiBot/move', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({x, y})
+                })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.x !== undefined && data.y !== undefined) {
+                        board[data.y][data.x] = 2;
+                        updateBoard();
+                        currentPlayer = 1;
+                        document.getElementById('status').textContent = 'Your turn';
+                    }
+                });
+            }
+        }
+        
+        function updateBoard() {
+            const cells = document.querySelectorAll('.cell');
+            cells.forEach(cell => {
+                const x = parseInt(cell.dataset.x);
+                const y = parseInt(cell.dataset.y);
+                
+                cell.innerHTML = '';
+                if (board[y][x] === 1) {
+                    const stone = document.createElement('div');
+                    stone.classList.add('black');
+                    cell.appendChild(stone);
+                } else if (board[y][x] === 2) {
+                    const stone = document.createElement('div');
+                    stone.classList.add('white');
+                    cell.appendChild(stone);
+                }
+            });
+        }
+        
+        function restartGame() {
+            board = Array(boardSize).fill().map(() => Array(boardSize).fill(0));
+            currentPlayer = 1;
+            document.getElementById('status').textContent = 'Your turn';
+            initBoard();
+        }
+        
+        // Initialize board
+        initBoard();
+    </script>
+</body>
+</html>
