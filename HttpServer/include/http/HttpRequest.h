@@ -73,6 +73,9 @@ public:
     { return contentLength_; }
 
     void swap(HttpRequest& that);
+    
+    // 获取Cookie
+    std::string getCookie(const std::string& name) const;
 
 private:
     Method                                       method_; // 请求方法
@@ -84,6 +87,7 @@ private:
     std::map<std::string, std::string>           headers_; // 请求头
     std::string                                  content_; // 请求体
     uint64_t                                     contentLength_ { 0 }; // 请求体长度
+    mutable std::unordered_map<std::string, std::string> cookies_; // 缓存的Cookie
 };  
 
 } // namespace http

@@ -561,6 +561,54 @@ WebApps/ExampleServer/src/ExampleServer.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_server.dir/build.make CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/ExampleServer.cpp.s
 .PHONY : WebApps/ExampleServer/src/ExampleServer.cpp.s
 
+WebApps/ExampleServer/src/game/Room.o: WebApps/ExampleServer/src/game/Room.cpp.o
+.PHONY : WebApps/ExampleServer/src/game/Room.o
+
+# target to build an object file
+WebApps/ExampleServer/src/game/Room.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_server.dir/build.make CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/Room.cpp.o
+.PHONY : WebApps/ExampleServer/src/game/Room.cpp.o
+
+WebApps/ExampleServer/src/game/Room.i: WebApps/ExampleServer/src/game/Room.cpp.i
+.PHONY : WebApps/ExampleServer/src/game/Room.i
+
+# target to preprocess a source file
+WebApps/ExampleServer/src/game/Room.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_server.dir/build.make CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/Room.cpp.i
+.PHONY : WebApps/ExampleServer/src/game/Room.cpp.i
+
+WebApps/ExampleServer/src/game/Room.s: WebApps/ExampleServer/src/game/Room.cpp.s
+.PHONY : WebApps/ExampleServer/src/game/Room.s
+
+# target to generate assembly for a file
+WebApps/ExampleServer/src/game/Room.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_server.dir/build.make CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/Room.cpp.s
+.PHONY : WebApps/ExampleServer/src/game/Room.cpp.s
+
+WebApps/ExampleServer/src/game/RoomManager.o: WebApps/ExampleServer/src/game/RoomManager.cpp.o
+.PHONY : WebApps/ExampleServer/src/game/RoomManager.o
+
+# target to build an object file
+WebApps/ExampleServer/src/game/RoomManager.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_server.dir/build.make CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/RoomManager.cpp.o
+.PHONY : WebApps/ExampleServer/src/game/RoomManager.cpp.o
+
+WebApps/ExampleServer/src/game/RoomManager.i: WebApps/ExampleServer/src/game/RoomManager.cpp.i
+.PHONY : WebApps/ExampleServer/src/game/RoomManager.i
+
+# target to preprocess a source file
+WebApps/ExampleServer/src/game/RoomManager.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_server.dir/build.make CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/RoomManager.cpp.i
+.PHONY : WebApps/ExampleServer/src/game/RoomManager.cpp.i
+
+WebApps/ExampleServer/src/game/RoomManager.s: WebApps/ExampleServer/src/game/RoomManager.cpp.s
+.PHONY : WebApps/ExampleServer/src/game/RoomManager.s
+
+# target to generate assembly for a file
+WebApps/ExampleServer/src/game/RoomManager.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_server.dir/build.make CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/RoomManager.cpp.s
+.PHONY : WebApps/ExampleServer/src/game/RoomManager.cpp.s
+
 WebApps/ExampleServer/src/handlers/AiGameMoveHandler.o: WebApps/ExampleServer/src/handlers/AiGameMoveHandler.cpp.o
 .PHONY : WebApps/ExampleServer/src/handlers/AiGameMoveHandler.o
 
@@ -753,6 +801,54 @@ WebApps/ExampleServer/src/handlers/RegisterHandler.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_server.dir/build.make CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RegisterHandler.cpp.s
 .PHONY : WebApps/ExampleServer/src/handlers/RegisterHandler.cpp.s
 
+WebApps/ExampleServer/src/handlers/RoomHandler.o: WebApps/ExampleServer/src/handlers/RoomHandler.cpp.o
+.PHONY : WebApps/ExampleServer/src/handlers/RoomHandler.o
+
+# target to build an object file
+WebApps/ExampleServer/src/handlers/RoomHandler.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_server.dir/build.make CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomHandler.cpp.o
+.PHONY : WebApps/ExampleServer/src/handlers/RoomHandler.cpp.o
+
+WebApps/ExampleServer/src/handlers/RoomHandler.i: WebApps/ExampleServer/src/handlers/RoomHandler.cpp.i
+.PHONY : WebApps/ExampleServer/src/handlers/RoomHandler.i
+
+# target to preprocess a source file
+WebApps/ExampleServer/src/handlers/RoomHandler.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_server.dir/build.make CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomHandler.cpp.i
+.PHONY : WebApps/ExampleServer/src/handlers/RoomHandler.cpp.i
+
+WebApps/ExampleServer/src/handlers/RoomHandler.s: WebApps/ExampleServer/src/handlers/RoomHandler.cpp.s
+.PHONY : WebApps/ExampleServer/src/handlers/RoomHandler.s
+
+# target to generate assembly for a file
+WebApps/ExampleServer/src/handlers/RoomHandler.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_server.dir/build.make CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomHandler.cpp.s
+.PHONY : WebApps/ExampleServer/src/handlers/RoomHandler.cpp.s
+
+WebApps/ExampleServer/src/handlers/RoomStartHandler.o: WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.o
+.PHONY : WebApps/ExampleServer/src/handlers/RoomStartHandler.o
+
+# target to build an object file
+WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_server.dir/build.make CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.o
+.PHONY : WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.o
+
+WebApps/ExampleServer/src/handlers/RoomStartHandler.i: WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.i
+.PHONY : WebApps/ExampleServer/src/handlers/RoomStartHandler.i
+
+# target to preprocess a source file
+WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_server.dir/build.make CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.i
+.PHONY : WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.i
+
+WebApps/ExampleServer/src/handlers/RoomStartHandler.s: WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.s
+.PHONY : WebApps/ExampleServer/src/handlers/RoomStartHandler.s
+
+# target to generate assembly for a file
+WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/simple_server.dir/build.make CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.s
+.PHONY : WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.s
+
 WebApps/ExampleServer/src/main.o: WebApps/ExampleServer/src/main.cpp.o
 .PHONY : WebApps/ExampleServer/src/main.o
 
@@ -840,6 +936,12 @@ help:
 	@echo "... WebApps/ExampleServer/src/ExampleServer.o"
 	@echo "... WebApps/ExampleServer/src/ExampleServer.i"
 	@echo "... WebApps/ExampleServer/src/ExampleServer.s"
+	@echo "... WebApps/ExampleServer/src/game/Room.o"
+	@echo "... WebApps/ExampleServer/src/game/Room.i"
+	@echo "... WebApps/ExampleServer/src/game/Room.s"
+	@echo "... WebApps/ExampleServer/src/game/RoomManager.o"
+	@echo "... WebApps/ExampleServer/src/game/RoomManager.i"
+	@echo "... WebApps/ExampleServer/src/game/RoomManager.s"
 	@echo "... WebApps/ExampleServer/src/handlers/AiGameMoveHandler.o"
 	@echo "... WebApps/ExampleServer/src/handlers/AiGameMoveHandler.i"
 	@echo "... WebApps/ExampleServer/src/handlers/AiGameMoveHandler.s"
@@ -864,6 +966,12 @@ help:
 	@echo "... WebApps/ExampleServer/src/handlers/RegisterHandler.o"
 	@echo "... WebApps/ExampleServer/src/handlers/RegisterHandler.i"
 	@echo "... WebApps/ExampleServer/src/handlers/RegisterHandler.s"
+	@echo "... WebApps/ExampleServer/src/handlers/RoomHandler.o"
+	@echo "... WebApps/ExampleServer/src/handlers/RoomHandler.i"
+	@echo "... WebApps/ExampleServer/src/handlers/RoomHandler.s"
+	@echo "... WebApps/ExampleServer/src/handlers/RoomStartHandler.o"
+	@echo "... WebApps/ExampleServer/src/handlers/RoomStartHandler.i"
+	@echo "... WebApps/ExampleServer/src/handlers/RoomStartHandler.s"
 	@echo "... WebApps/ExampleServer/src/main.o"
 	@echo "... WebApps/ExampleServer/src/main.i"
 	@echo "... WebApps/ExampleServer/src/main.s"

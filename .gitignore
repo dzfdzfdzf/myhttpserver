@@ -1,0 +1,20 @@
+# Build directories
+build/
+build_new/
+
+# Compiled files
+*.o
+*.so
+*.dll
+*.exe
+
+# IDE files
+.vscode/
+.idea/
+
+# Log files
+*.log
+
+# Database files
+*.db
+*.sqlite

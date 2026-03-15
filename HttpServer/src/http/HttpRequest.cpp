@@ -140,6 +140,53 @@ void HttpRequest::swap(HttpRequest &that)
     std::swap(version_, that.version_);
     std::swap(headers_, that.headers_);
     std::swap(receiveTime_, that.receiveTime_);
+    std::swap(cookies_, that.cookies_);
+}
+
+std::string HttpRequest::getCookie(const std::string& name) const
+{
+    // 解析Cookie（如果还没有解析）
+    if (cookies_.empty()) {
+        auto it = headers_.find("Cookie");
+        if (it != headers_.end()) {
+            const std::string& cookieHeader = it->second;
+            size_t start = 0;
+            size_t end = 0;
+            
+            while (start < cookieHeader.size()) {
+                // 找到键值对的结束位置
+                end = cookieHeader.find(';', start);
+                if (end == std::string::npos) {
+                    end = cookieHeader.size();
+                }
+                
+                // 提取键值对
+                std::string pair = cookieHeader.substr(start, end - start);
+                size_t eqPos = pair.find('=');
+                if (eqPos != std::string::npos) {
+                    std::string key = pair.substr(0, eqPos);
+                    std::string value = pair.substr(eqPos + 1);
+                    
+                    // 去除空格
+                    key.erase(0, key.find_first_not_of(" \t"));
+                    key.erase(key.find_last_not_of(" \t") + 1);
+                    value.erase(0, value.find_first_not_of(" \t"));
+                    value.erase(value.find_last_not_of(" \t") + 1);
+                    
+                    cookies_[key] = value;
+                }
+                
+                start = end + 1;
+            }
+        }
+    }
+    
+    // 查找指定的Cookie
+    auto it = cookies_.find(name);
+    if (it != cookies_.end()) {
+        return it->second;
+    }
+    return "";
 }
 
 } // namespace http

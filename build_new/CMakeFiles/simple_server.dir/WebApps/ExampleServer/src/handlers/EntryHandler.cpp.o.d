@@ -402,6 +402,11 @@ CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/EntryHandler.cpp
  /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/LogoutHandler.h \
  /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/AiGameMoveHandler.h \
  /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/GameBackendHandler.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/RoomHandler.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../include/ExampleServer.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../include/game/RoomManager.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../include/game/Room.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/RoomStartHandler.h \
  /usr/include/c++/11/fstream \
  /usr/include/x86_64-linux-gnu/c++/11/bits/basic_file.h \
  /usr/include/x86_64-linux-gnu/c++/11/bits/c++io.h \

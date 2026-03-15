@@ -40,5 +40,11 @@ void MemorySessionStorage::remove(const std::string& sessionId)
     sessions_.erase(sessionId);
 }
 
+// 获取当前存储的会话数量
+size_t MemorySessionStorage::size() const
+{
+    return sessions_.size();
+}
+
 } // namespace session
 } // namespace http

@@ -48,19 +48,39 @@
         <h1>Example Server - Backend</h1>
         <div class="stats">
             <div class="stat-item">
-                <div class="stat-value">0</div>
+                <div class="stat-value" id="currentOnline">0</div>
                 <div>Current Online</div>
             </div>
             <div class="stat-item">
-                <div class="stat-value">0</div>
+                <div class="stat-value" id="maxOnline">0</div>
                 <div>Max Online</div>
             </div>
             <div class="stat-item">
-                <div class="stat-value">0</div>
+                <div class="stat-value" id="userCount">0</div>
                 <div>User Count</div>
             </div>
         </div>
         <p>Example server backend dashboard</p>
     </div>
+    <script>
+        function fetchStats() {
+            fetch('/backend_data')
+                .then(response => response.json())
+                .then(data => {
+                    document.getElementById('currentOnline').textContent = data.currentOnline;
+                    document.getElementById('maxOnline').textContent = data.maxOnline;
+                    document.getElementById('userCount').textContent = data.userCount;
+                })
+                .catch(error => {
+                    console.error('Error fetching stats:', error);
+                });
+        }
+        
+        // 初始加载数据
+        fetchStats();
+        
+        // 每5秒刷新一次数据
+        setInterval(fetchStats, 5000);
+    </script>
 </body>
 </html>

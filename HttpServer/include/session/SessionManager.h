@@ -30,6 +30,12 @@ public:
     {
         storage_->save(session);
     }
+    
+    // 获取当前会话数量
+    size_t getSessionCount() const
+    {
+        return storage_->size();
+    }
 private:
     std::string generateSessionId();
     std::string getSessionIdFromCookie(const HttpRequest& req);

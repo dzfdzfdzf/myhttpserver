@@ -335,10 +335,38 @@ CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/ExampleServer.cpp.s: cmak
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/ExampleServer.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/ExampleServer.cpp -o CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/ExampleServer.cpp.s
 
+CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/Room.cpp.o: CMakeFiles/simple_server.dir/flags.make
+CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/Room.cpp.o: ../WebApps/ExampleServer/src/game/Room.cpp
+CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/Room.cpp.o: CMakeFiles/simple_server.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ubuntu/httpserver/Kama-HTTPServer/build_new/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/Room.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/Room.cpp.o -MF CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/Room.cpp.o.d -o CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/Room.cpp.o -c /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/game/Room.cpp
+
+CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/Room.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/Room.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/game/Room.cpp > CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/Room.cpp.i
+
+CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/Room.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/Room.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/game/Room.cpp -o CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/Room.cpp.s
+
+CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/RoomManager.cpp.o: CMakeFiles/simple_server.dir/flags.make
+CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/RoomManager.cpp.o: ../WebApps/ExampleServer/src/game/RoomManager.cpp
+CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/RoomManager.cpp.o: CMakeFiles/simple_server.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ubuntu/httpserver/Kama-HTTPServer/build_new/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/RoomManager.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/RoomManager.cpp.o -MF CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/RoomManager.cpp.o.d -o CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/RoomManager.cpp.o -c /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/game/RoomManager.cpp
+
+CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/RoomManager.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/RoomManager.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/game/RoomManager.cpp > CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/RoomManager.cpp.i
+
+CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/RoomManager.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/RoomManager.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/game/RoomManager.cpp -o CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/RoomManager.cpp.s
+
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameMoveHandler.cpp.o: CMakeFiles/simple_server.dir/flags.make
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameMoveHandler.cpp.o: ../WebApps/ExampleServer/src/handlers/AiGameMoveHandler.cpp
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameMoveHandler.cpp.o: CMakeFiles/simple_server.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ubuntu/httpserver/Kama-HTTPServer/build_new/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameMoveHandler.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ubuntu/httpserver/Kama-HTTPServer/build_new/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameMoveHandler.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameMoveHandler.cpp.o -MF CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameMoveHandler.cpp.o.d -o CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameMoveHandler.cpp.o -c /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/AiGameMoveHandler.cpp
 
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameMoveHandler.cpp.i: cmake_force
@@ -352,7 +380,7 @@ CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameMoveHandle
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameStartHandler.cpp.o: CMakeFiles/simple_server.dir/flags.make
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameStartHandler.cpp.o: ../WebApps/ExampleServer/src/handlers/AiGameStartHandler.cpp
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameStartHandler.cpp.o: CMakeFiles/simple_server.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ubuntu/httpserver/Kama-HTTPServer/build_new/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameStartHandler.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ubuntu/httpserver/Kama-HTTPServer/build_new/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameStartHandler.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameStartHandler.cpp.o -MF CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameStartHandler.cpp.o.d -o CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameStartHandler.cpp.o -c /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/AiGameStartHandler.cpp
 
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameStartHandler.cpp.i: cmake_force
@@ -366,7 +394,7 @@ CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameStartHandl
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/EntryHandler.cpp.o: CMakeFiles/simple_server.dir/flags.make
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/EntryHandler.cpp.o: ../WebApps/ExampleServer/src/handlers/EntryHandler.cpp
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/EntryHandler.cpp.o: CMakeFiles/simple_server.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ubuntu/httpserver/Kama-HTTPServer/build_new/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/EntryHandler.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ubuntu/httpserver/Kama-HTTPServer/build_new/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/EntryHandler.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/EntryHandler.cpp.o -MF CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/EntryHandler.cpp.o.d -o CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/EntryHandler.cpp.o -c /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/EntryHandler.cpp
 
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/EntryHandler.cpp.i: cmake_force
@@ -380,7 +408,7 @@ CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/EntryHandler.cpp
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/GameBackendHandler.cpp.o: CMakeFiles/simple_server.dir/flags.make
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/GameBackendHandler.cpp.o: ../WebApps/ExampleServer/src/handlers/GameBackendHandler.cpp
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/GameBackendHandler.cpp.o: CMakeFiles/simple_server.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ubuntu/httpserver/Kama-HTTPServer/build_new/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/GameBackendHandler.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ubuntu/httpserver/Kama-HTTPServer/build_new/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/GameBackendHandler.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/GameBackendHandler.cpp.o -MF CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/GameBackendHandler.cpp.o.d -o CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/GameBackendHandler.cpp.o -c /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/GameBackendHandler.cpp
 
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/GameBackendHandler.cpp.i: cmake_force
@@ -394,7 +422,7 @@ CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/GameBackendHandl
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/LoginHandler.cpp.o: CMakeFiles/simple_server.dir/flags.make
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/LoginHandler.cpp.o: ../WebApps/ExampleServer/src/handlers/LoginHandler.cpp
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/LoginHandler.cpp.o: CMakeFiles/simple_server.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ubuntu/httpserver/Kama-HTTPServer/build_new/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/LoginHandler.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ubuntu/httpserver/Kama-HTTPServer/build_new/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/LoginHandler.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/LoginHandler.cpp.o -MF CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/LoginHandler.cpp.o.d -o CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/LoginHandler.cpp.o -c /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/LoginHandler.cpp
 
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/LoginHandler.cpp.i: cmake_force
@@ -408,7 +436,7 @@ CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/LoginHandler.cpp
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/Loginout.cpp.o: CMakeFiles/simple_server.dir/flags.make
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/Loginout.cpp.o: ../WebApps/ExampleServer/src/handlers/Loginout.cpp
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/Loginout.cpp.o: CMakeFiles/simple_server.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ubuntu/httpserver/Kama-HTTPServer/build_new/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/Loginout.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ubuntu/httpserver/Kama-HTTPServer/build_new/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/Loginout.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/Loginout.cpp.o -MF CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/Loginout.cpp.o.d -o CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/Loginout.cpp.o -c /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/Loginout.cpp
 
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/Loginout.cpp.i: cmake_force
@@ -422,7 +450,7 @@ CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/Loginout.cpp.s: 
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/MenuHandler.cpp.o: CMakeFiles/simple_server.dir/flags.make
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/MenuHandler.cpp.o: ../WebApps/ExampleServer/src/handlers/MenuHandler.cpp
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/MenuHandler.cpp.o: CMakeFiles/simple_server.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ubuntu/httpserver/Kama-HTTPServer/build_new/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/MenuHandler.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ubuntu/httpserver/Kama-HTTPServer/build_new/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/MenuHandler.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/MenuHandler.cpp.o -MF CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/MenuHandler.cpp.o.d -o CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/MenuHandler.cpp.o -c /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/MenuHandler.cpp
 
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/MenuHandler.cpp.i: cmake_force
@@ -436,7 +464,7 @@ CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/MenuHandler.cpp.
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RegisterHandler.cpp.o: CMakeFiles/simple_server.dir/flags.make
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RegisterHandler.cpp.o: ../WebApps/ExampleServer/src/handlers/RegisterHandler.cpp
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RegisterHandler.cpp.o: CMakeFiles/simple_server.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ubuntu/httpserver/Kama-HTTPServer/build_new/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RegisterHandler.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ubuntu/httpserver/Kama-HTTPServer/build_new/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RegisterHandler.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RegisterHandler.cpp.o -MF CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RegisterHandler.cpp.o.d -o CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RegisterHandler.cpp.o -c /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/RegisterHandler.cpp
 
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RegisterHandler.cpp.i: cmake_force
@@ -446,6 +474,34 @@ CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RegisterHandler.
 CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RegisterHandler.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RegisterHandler.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/RegisterHandler.cpp -o CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RegisterHandler.cpp.s
+
+CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomHandler.cpp.o: CMakeFiles/simple_server.dir/flags.make
+CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomHandler.cpp.o: ../WebApps/ExampleServer/src/handlers/RoomHandler.cpp
+CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomHandler.cpp.o: CMakeFiles/simple_server.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ubuntu/httpserver/Kama-HTTPServer/build_new/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomHandler.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomHandler.cpp.o -MF CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomHandler.cpp.o.d -o CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomHandler.cpp.o -c /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/RoomHandler.cpp
+
+CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomHandler.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomHandler.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/RoomHandler.cpp > CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomHandler.cpp.i
+
+CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomHandler.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomHandler.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/RoomHandler.cpp -o CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomHandler.cpp.s
+
+CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.o: CMakeFiles/simple_server.dir/flags.make
+CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.o: ../WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp
+CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.o: CMakeFiles/simple_server.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/ubuntu/httpserver/Kama-HTTPServer/build_new/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.o -MF CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.o.d -o CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.o -c /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp
+
+CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp > CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.i
+
+CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp -o CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.s
 
 # Object files for target simple_server
 simple_server_OBJECTS = \
@@ -468,6 +524,8 @@ simple_server_OBJECTS = \
 "CMakeFiles/simple_server.dir/HttpServer/src/utils/db/DbConnection.cpp.o" \
 "CMakeFiles/simple_server.dir/HttpServer/src/utils/db/DbConnectionPool.cpp.o" \
 "CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/ExampleServer.cpp.o" \
+"CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/Room.cpp.o" \
+"CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/RoomManager.cpp.o" \
 "CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameMoveHandler.cpp.o" \
 "CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameStartHandler.cpp.o" \
 "CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/EntryHandler.cpp.o" \
@@ -475,7 +533,9 @@ simple_server_OBJECTS = \
 "CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/LoginHandler.cpp.o" \
 "CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/Loginout.cpp.o" \
 "CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/MenuHandler.cpp.o" \
-"CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RegisterHandler.cpp.o"
+"CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RegisterHandler.cpp.o" \
+"CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomHandler.cpp.o" \
+"CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.o"
 
 # External object files for target simple_server
 simple_server_EXTERNAL_OBJECTS =
@@ -499,6 +559,8 @@ simple_server: CMakeFiles/simple_server.dir/HttpServer/src/ssl/SslContext.cpp.o
 simple_server: CMakeFiles/simple_server.dir/HttpServer/src/utils/db/DbConnection.cpp.o
 simple_server: CMakeFiles/simple_server.dir/HttpServer/src/utils/db/DbConnectionPool.cpp.o
 simple_server: CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/ExampleServer.cpp.o
+simple_server: CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/Room.cpp.o
+simple_server: CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/game/RoomManager.cpp.o
 simple_server: CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameMoveHandler.cpp.o
 simple_server: CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameStartHandler.cpp.o
 simple_server: CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/EntryHandler.cpp.o
@@ -507,9 +569,11 @@ simple_server: CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/L
 simple_server: CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/Loginout.cpp.o
 simple_server: CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/MenuHandler.cpp.o
 simple_server: CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RegisterHandler.cpp.o
+simple_server: CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomHandler.cpp.o
+simple_server: CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RoomStartHandler.cpp.o
 simple_server: CMakeFiles/simple_server.dir/build.make
 simple_server: CMakeFiles/simple_server.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/ubuntu/httpserver/Kama-HTTPServer/build_new/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Linking CXX executable simple_server"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/ubuntu/httpserver/Kama-HTTPServer/build_new/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Linking CXX executable simple_server"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/simple_server.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

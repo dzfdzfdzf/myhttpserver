@@ -402,6 +402,11 @@ CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/LoginHandler.cpp
  /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/LogoutHandler.h \
  /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/AiGameMoveHandler.h \
  /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/GameBackendHandler.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/RoomHandler.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../include/ExampleServer.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../include/game/RoomManager.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../include/game/Room.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/RoomStartHandler.h \
  /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../../../HttpServer/include/utils/MysqlUtil.h \
  /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../../../HttpServer/include/utils/db/DbConnectionPool.h \
  /usr/include/c++/11/queue /usr/include/c++/11/bits/stl_queue.h \
@@ -439,4 +444,5 @@ CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/LoginHandler.cpp
  /usr/include/mysql/typelib.h /usr/include/mysql/my_alloc.h \
  /usr/include/mysql/mysql/psi/psi_memory.h \
  /usr/include/mysql/mysql/psi/psi_base.h \
- /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../../../HttpServer/include/utils/db/DbException.h
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../../../HttpServer/include/utils/db/DbException.h \
+ /usr/include/c++/11/iomanip /usr/include/c++/11/bits/quoted_string.h

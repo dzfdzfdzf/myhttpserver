@@ -104,10 +104,74 @@
             }
         }
         
+        function checkWin(x, y, player) {
+            // 检查水平方向
+            let count = 0;
+            for (let i = Math.max(0, x - 4); i <= Math.min(boardSize - 1, x + 4); i++) {
+                if (board[y][i] === player) {
+                    count++;
+                    if (count === 5) return true;
+                } else {
+                    count = 0;
+                }
+            }
+            
+            // 检查垂直方向
+            count = 0;
+            for (let i = Math.max(0, y - 4); i <= Math.min(boardSize - 1, y + 4); i++) {
+                if (board[i][x] === player) {
+                    count++;
+                    if (count === 5) return true;
+                } else {
+                    count = 0;
+                }
+            }
+            
+            // 检查左上到右下方向
+            count = 0;
+            for (let i = -4; i <= 4; i++) {
+                let nx = x + i;
+                let ny = y + i;
+                if (nx >= 0 && nx < boardSize && ny >= 0 && ny < boardSize) {
+                    if (board[ny][nx] === player) {
+                        count++;
+                        if (count === 5) return true;
+                    } else {
+                        count = 0;
+                    }
+                }
+            }
+            
+            // 检查右上到左下方向
+            count = 0;
+            for (let i = -4; i <= 4; i++) {
+                let nx = x + i;
+                let ny = y - i;
+                if (nx >= 0 && nx < boardSize && ny >= 0 && ny < boardSize) {
+                    if (board[ny][nx] === player) {
+                        count++;
+                        if (count === 5) return true;
+                    } else {
+                        count = 0;
+                    }
+                }
+            }
+            
+            return false;
+        }
+        
         function handleCellClick(x, y) {
             if (board[y][x] === 0 && currentPlayer === 1) {
                 board[y][x] = 1;
                 updateBoard();
+                
+                // 检查玩家是否获胜
+                if (checkWin(x, y, 1)) {
+                    document.getElementById('status').textContent = 'You win!';
+                    currentPlayer = 0; // 游戏结束
+                    return;
+                }
+                
                 currentPlayer = 2;
                 document.getElementById('status').textContent = 'AI thinking...';
                 
@@ -124,6 +188,14 @@
                     if (data.x !== undefined && data.y !== undefined) {
                         board[data.y][data.x] = 2;
                         updateBoard();
+                        
+                        // 检查AI是否获胜
+                        if (checkWin(data.x, data.y, 2)) {
+                            document.getElementById('status').textContent = 'AI wins!';
+                            currentPlayer = 0; // 游戏结束
+                            return;
+                        }
+                        
                         currentPlayer = 1;
                         document.getElementById('status').textContent = 'Your turn';
                     }

@@ -9,7 +9,7 @@ AiGameStartHandler::AiGameStartHandler(ExampleServer* server)
 void AiGameStartHandler::handle(const http::HttpRequest& req, http::HttpResponse* resp)
 {
     // 读取ChessGameVsAi.html文件并返回
-    std::string filePath = "./WebApps/ExampleServer/resource/ChessGameVsAi.html";
+    std::string filePath = "../WebApps/ExampleServer/resource/ChessGameVsAi.html";
     std::ifstream file(filePath);
     if (file.is_open()) {
         std::string content((std::istreambuf_iterator<char>(file)),

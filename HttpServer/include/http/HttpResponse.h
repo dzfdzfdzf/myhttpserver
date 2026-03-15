@@ -25,6 +25,7 @@ public:
     HttpResponse(bool close = true)
         : statusCode_(kUnknown)
         , closeConnection_(close)
+        , httpVersion_("HTTP/1.1")
     {}
 
     void setVersion(std::string version)

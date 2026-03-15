@@ -9,7 +9,7 @@ GameBackendHandler::GameBackendHandler(ExampleServer* server)
 void GameBackendHandler::handle(const http::HttpRequest& req, http::HttpResponse* resp)
 {
     // 读取Backend.html文件并返回
-    std::string filePath = "./WebApps/ExampleServer/resource/Backend.html";
+    std::string filePath = "../WebApps/ExampleServer/resource/Backend.html";
     std::ifstream file(filePath);
     if (file.is_open()) {
         std::string content((std::istreambuf_iterator<char>(file)),

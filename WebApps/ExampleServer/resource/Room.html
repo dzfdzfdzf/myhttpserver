@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example Server - Room</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        .button {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+            width: 200px;
+        }
+
+        .button:hover {
+            background-color: #45a049;
+        }
+
+        .room-list {
+            margin: 20px 0;
+        }
+
+        .room-item {
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            margin: 10px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .room-id {
+            font-weight: bold;
+        }
+
+        .join-button {
+            padding: 5px 10px;
+            background-color: #2196F3;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .join-button:hover {
+            background-color: #0b7dda;
+        }
+
+        .status {
+            text-align: center;
+            margin: 20px 0;
+            font-size: 18px;
+            color: #333;
+        }
+
+        .game-board {
+            display: grid;
+            grid-template-columns: repeat(15, 40px);
+            grid-template-rows: repeat(15, 40px);
+            gap: 1px;
+            background-color: #8B4513;
+            margin: 20px auto;
+            width: 600px;
+            height: 600px;
+        }
+
+        .cell {
+            background-color: #DEB887;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        .cell:hover {
+            background-color: #D2B48C;
+        }
+
+        .black {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background-color: black;
+        }
+
+        .white {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background-color: white;
+            border: 1px solid #333;
+        }
+
+        .leave-button {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 20px;
+            background-color: #f44336;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .leave-button:hover {
+            background-color: #da190b;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Example Server - Multiplayer Game</h1>
+
+        <!-- 房间列表页面 -->
+        <div id="roomListPage">
+            <a href="#" class="button" onclick="createRoom()">Create Room</a>
+            <h2>Available Rooms</h2>
+            <div class="room-list" id="roomList">
+                <!-- 房间列表将通过JavaScript动态添加 -->
+            </div>
+        </div>
+
+        <!-- 游戏页面 -->
+        <div id="gamePage" style="display: none;">
+            <div class="status" id="gameStatus">Waiting for opponent...</div>
+            <div class="game-board" id="gameBoard"></div>
+            <button class="leave-button" onclick="leaveRoom()">Leave Room</button>
+        </div>
+    </div>
+
+    <script>
+        const boardSize = 15;
+        let board = Array(boardSize).fill().map(() => Array(boardSize).fill(0));
+        let currentPlayer = 1;
+        let roomId = null;
+        let playerId = 1;
+        let gameStarted = false;
+        let gameEnded = false;
+
+        // 初始化页面
+        function init() {
+            loadRoomList();
+            setInterval(loadRoomList, 5000); // 每5秒刷新一次房间列表
+        }
+
+        // 加载房间列表
+        function loadRoomList() {
+            fetch('/room/list')
+                .then(response => response.json())
+                .then(data => {
+                    const roomList = document.getElementById('roomList');
+                    roomList.innerHTML = '';
+
+                    if (data.rooms && data.rooms.length > 0) {
+                        data.rooms.forEach(room => {
+                            const roomItem = document.createElement('div');
+                            roomItem.className = 'room-item';
+                            roomItem.innerHTML = `
+                                <span class="room-id">Room: ${room}</span>
+                                <button class="join-button" onclick="joinRoom('${room}')">Join</button>
+                            `;
+                            roomList.appendChild(roomItem);
+                        });
+                    } else {
+                        roomList.innerHTML = '<p>No available rooms</p>';
+                    }
+                })
+                .catch(error => {
+                    console.error('Error loading room list:', error);
+                });
+        }
+
+        // 创建房间
+        function createRoom() {
+            fetch('/room/create', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({})
+            })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.roomId) {
+                        roomId = data.roomId;
+                        playerId = 1; // 创建者是1号玩家
+                        showGamePage();
+                        startGame();
+                    }
+                })
+                .catch(error => {
+                    console.error('Error creating room:', error);
+                });
+        }
+
+        // 加入房间
+        function joinRoom(room) {
+            fetch('/room/join', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({ roomId: room })
+            })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.status === 'success') {
+                        roomId = room;
+                        playerId = 2; // 加入者是2号玩家
+                        showGamePage();
+                        startGame();
+                    }
+                })
+                .catch(error => {
+                    console.error('Error joining room:', error);
+                });
+        }
+
+        // 离开房间
+        function leaveRoom() {
+            fetch('/room/leave', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({ roomId: roomId })
+            })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.status === 'success') {
+                        roomId = null;
+                        playerId = 1;
+                        gameStarted = false;
+                        gameEnded = false;
+                        showRoomListPage();
+                    }
+                })
+                .catch(error => {
+                    console.error('Error leaving room:', error);
+                });
+        }
+
+        // 显示房间列表页面
+        function showRoomListPage() {
+            document.getElementById('roomListPage').style.display = 'block';
+            document.getElementById('gamePage').style.display = 'none';
+        }
+
+        // 显示游戏页面
+        function showGamePage() {
+            document.getElementById('roomListPage').style.display = 'none';
+            document.getElementById('gamePage').style.display = 'block';
+            initGameBoard();
+        }
+
+        // 初始化游戏棋盘
+        function initGameBoard() {
+            const boardElement = document.getElementById('gameBoard');
+            boardElement.innerHTML = '';
+
+            for (let y = 0; y < boardSize; y++) {
+                for (let x = 0; x < boardSize; x++) {
+                    const cell = document.createElement('div');
+                    cell.classList.add('cell');
+                    cell.dataset.x = x;
+                    cell.dataset.y = y;
+                    cell.addEventListener('click', () => handleCellClick(x, y));
+                    boardElement.appendChild(cell);
+                }
+            }
+        }
+
+        // 处理单元格点击
+        function handleCellClick(x, y) {
+            if (board[y][x] === 0 && currentPlayer === playerId) {
+                // 发送落子请求
+                fetch('/room/move', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ roomId: roomId, x: x, y: y })
+                })
+                    .then(response => response.json())
+                    .then(data => {
+                        if (data.x !== undefined && data.y !== undefined) {
+                            board[data.y][data.x] = playerId;
+                            updateBoard();
+
+                            if (data.win) {
+                                document.getElementById('gameStatus').textContent = 'You win!';
+                                currentPlayer = 0; // 游戏结束
+                                gameEnded = true;
+                            } else {
+                                currentPlayer = 3 - playerId; // 切换玩家
+                                document.getElementById('gameStatus').textContent = 'Opponent\'s turn';
+                            }
+                        }
+                    })
+                    .catch(error => {
+                        console.error('Error making move:', error);
+                    });
+            }
+        }
+
+        // 更新棋盘
+        function updateBoard() {
+            const cells = document.querySelectorAll('.cell');
+            cells.forEach(cell => {
+                const x = parseInt(cell.dataset.x);
+                const y = parseInt(cell.dataset.y);
+
+                cell.innerHTML = '';
+                if (board[y][x] === 1) {
+                    const stone = document.createElement('div');
+                    stone.classList.add('black');
+                    cell.appendChild(stone);
+                } else if (board[y][x] === 2) {
+                    const stone = document.createElement('div');
+                    stone.classList.add('white');
+                    cell.appendChild(stone);
+                }
+            });
+        }
+
+        // 开始游戏
+        function startGame() {
+            // 定期检查房间状态
+            setInterval(() => {
+                fetch('/room/status', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ roomId: roomId })
+                })
+                    .then(response => response.json())
+                    .then(data => {
+                        if (data.isFull && !gameStarted) {
+                            gameStarted = true;
+                            document.getElementById('gameStatus').textContent = 'Game started!';
+                        }
+
+                        if (!gameEnded && data.currentPlayer !== currentPlayer) {
+                            currentPlayer = data.currentPlayer;
+                            if (currentPlayer === playerId) {
+                                document.getElementById('gameStatus').textContent = 'Your turn';
+                            } else {
+                                document.getElementById('gameStatus').textContent = 'Opponent\'s turn';
+                            }
+                        }
+
+                        // 检查游戏是否结束
+                        if (data.gameEnded && !gameEnded) {
+                            gameEnded = true;
+                            // 检查是否是自己赢了
+                            // 这里需要根据实际情况判断谁赢了
+                            // 暂时简单显示游戏结束
+                            document.getElementById('gameStatus').textContent = 'Game ended!';
+                        }
+
+                        // 更新棋盘状态
+                        if (data.board) {
+                            board = data.board;
+                            updateBoard();
+                        }
+                    })
+                    .catch(error => {
+                        console.error('Error checking room status:', error);
+                    });
+            }, 1000); // 每秒检查一次
+        }
+
+        // 页面加载完成后初始化
+        window.onload = init;
+    </script>
+</body>
+
+</html>

@@ -395,4 +395,9 @@ CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/main.cpp.o: \
  /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/../include/handlers/AiGameStartHandler.h \
  /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/../include/handlers/LogoutHandler.h \
  /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/../include/handlers/AiGameMoveHandler.h \
- /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/../include/handlers/GameBackendHandler.h
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/../include/handlers/GameBackendHandler.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/../include/handlers/RoomHandler.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../include/ExampleServer.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../include/game/RoomManager.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../include/game/Room.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/../include/handlers/RoomStartHandler.h

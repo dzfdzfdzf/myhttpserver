@@ -9,7 +9,7 @@ EntryHandler::EntryHandler(ExampleServer* server)
 void EntryHandler::handle(const http::HttpRequest& req, http::HttpResponse* resp)
 {
     // 读取entry.html文件并返回
-    std::string filePath = "./WebApps/ExampleServer/resource/entry.html";
+    std::string filePath = "../WebApps/ExampleServer/resource/entry.html";
     std::ifstream file(filePath);
     if (file.is_open()) {
         std::string content((std::istreambuf_iterator<char>(file)),

@@ -401,4 +401,9 @@ CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/AiGameMoveHandle
  /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/AiGameStartHandler.h \
  /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/LogoutHandler.h \
  /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/AiGameMoveHandler.h \
- /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/GameBackendHandler.h
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/GameBackendHandler.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/RoomHandler.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../include/ExampleServer.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../include/game/RoomManager.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../include/game/Room.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/RoomStartHandler.h

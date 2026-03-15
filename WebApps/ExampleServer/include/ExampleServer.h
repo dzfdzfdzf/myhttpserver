@@ -11,6 +11,8 @@
 #include "handlers/LogoutHandler.h"
 #include "handlers/AiGameMoveHandler.h"
 #include "handlers/GameBackendHandler.h"
+#include "handlers/RoomHandler.h"
+#include "handlers/RoomStartHandler.h"
 
 class ExampleServer {
 public:
@@ -19,9 +21,10 @@ public:
 
     void setThreadNum(int numThreads);
     void start();
-    int getCurOnline() const;
+    int getCurOnline();
     int getMaxOnline() const;
-    int getUserCount() const;
+    int getUserCount();
+    std::shared_ptr<http::session::SessionManager> getSessionManager() const;
 
 private:
     void initialize();
@@ -29,7 +32,6 @@ private:
     void initializeMiddleware();
     void initializeRouter();
     void setSessionManager(std::unique_ptr<http::session::SessionManager> sessionManager);
-    std::shared_ptr<http::session::SessionManager> getSessionManager() const;
 
     http::HttpServer httpServer_;
     std::shared_ptr<http::session::SessionManager> sessionManager_;

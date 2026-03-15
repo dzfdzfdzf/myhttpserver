@@ -401,4 +401,48 @@ CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/handlers/RegisterHandler.
  /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/AiGameStartHandler.h \
  /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/LogoutHandler.h \
  /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/AiGameMoveHandler.h \
- /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/GameBackendHandler.h
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/GameBackendHandler.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/RoomHandler.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../include/ExampleServer.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../include/game/RoomManager.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../include/game/Room.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/handlers/../../include/handlers/RoomStartHandler.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../../../HttpServer/include/utils/MysqlUtil.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../../../HttpServer/include/utils/db/DbConnectionPool.h \
+ /usr/include/c++/11/queue /usr/include/c++/11/bits/stl_queue.h \
+ /usr/include/c++/11/mutex /usr/include/c++/11/bits/std_mutex.h \
+ /usr/include/c++/11/bits/unique_lock.h \
+ /usr/include/c++/11/condition_variable /usr/include/c++/11/thread \
+ /usr/include/c++/11/bits/std_thread.h \
+ /usr/include/c++/11/bits/this_thread_sleep.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../../../HttpServer/include/utils/db/DbConnection.h \
+ /usr/include/cppconn/connection.h /usr/include/cppconn/build_config.h \
+ /usr/include/cppconn/warning.h /usr/include/cppconn/sqlstring.h \
+ /usr/include/cppconn/variant.h /usr/include/c++/11/list \
+ /usr/include/c++/11/bits/stl_list.h /usr/include/c++/11/bits/list.tcc \
+ /usr/include/cppconn/exception.h \
+ /usr/include/cppconn/prepared_statement.h \
+ /usr/include/cppconn/statement.h /usr/include/cppconn/config.h \
+ /usr/include/inttypes.h /usr/include/cppconn/resultset.h \
+ /usr/include/cppconn/resultset_metadata.h \
+ /usr/include/cppconn/datatype.h /usr/include/cppconn/resultset.h \
+ /usr/include/mysql_driver.h /usr/local/include/boost/scoped_ptr.hpp \
+ /usr/local/include/boost/smart_ptr/scoped_ptr.hpp \
+ /usr/local/include/boost/assert.hpp \
+ /usr/local/include/boost/checked_delete.hpp \
+ /usr/local/include/boost/core/checked_delete.hpp \
+ /usr/local/include/boost/smart_ptr/detail/sp_nullptr_t.hpp \
+ /usr/local/include/boost/smart_ptr/detail/sp_disable_deprecated.hpp \
+ /usr/local/include/boost/smart_ptr/detail/sp_noexcept.hpp \
+ /usr/local/include/boost/smart_ptr/detail/operator_bool.hpp \
+ /usr/include/cppconn/driver.h /usr/include/cppconn/connection.h \
+ /usr/include/mysql/mysql.h /usr/include/mysql/mysql_version.h \
+ /usr/include/mysql/mysql_com.h /usr/include/mysql/binary_log_types.h \
+ /usr/include/mysql/my_command.h /usr/include/mysql/mysql_time.h \
+ /usr/include/mysql/my_list.h /usr/include/mysql/mysql/client_plugin.h \
+ /usr/include/mysql/mysql/plugin_auth_common.h \
+ /usr/include/mysql/typelib.h /usr/include/mysql/my_alloc.h \
+ /usr/include/mysql/mysql/psi/psi_memory.h \
+ /usr/include/mysql/mysql/psi/psi_base.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../../../HttpServer/include/utils/db/DbException.h \
+ /usr/include/c++/11/iomanip /usr/include/c++/11/bits/quoted_string.h

@@ -63,7 +63,7 @@ void ExampleServer::initializeRouter()
     // 注册
     httpServer_.Post("/register", std::make_shared<RegisterHandler>(this));
     // 登出
-    httpServer_.Post("/user/logout", std::make_shared<LogoutHandler>(this));
+    httpServer_.Get("/user/logout", std::make_shared<LogoutHandler>(this));
     // 菜单页面
     httpServer_.Get("/menu", std::make_shared<MenuHandler>(this));
     // 开始对战ai
@@ -75,12 +75,54 @@ void ExampleServer::initializeRouter()
     [this](const http::HttpRequest& req, http::HttpResponse* resp) {
             // 实现重启逻辑
     });
+    // 房间对战
+    httpServer_.Get("/room", std::make_shared<RoomStartHandler>(this));
 
     // 后台界面
     httpServer_.Get("/backend", std::make_shared<GameBackendHandler>(this));
     // 后台数据获取
     httpServer_.Get("/backend_data", [this](const http::HttpRequest& req, http::HttpResponse* resp) {
-        // 实现后台数据获取逻辑
+        int curOnline = getCurOnline();
+        int maxOnline = getMaxOnline();
+        int userCount = getUserCount();
+        
+        // 构建JSON响应
+        std::string body = R"({"currentOnline":)" + std::to_string(curOnline) + 
+                          R"(,"maxOnline":)" + std::to_string(maxOnline) + 
+                          R"(,"userCount":)" + std::to_string(userCount) + R"(})";
+        
+        resp->setStatusCode(http::HttpResponse::k200Ok);
+        resp->setStatusMessage("OK");
+        resp->setContentType("application/json");
+        resp->setContentLength(body.size());
+        resp->setBody(body);
+    });
+    
+    // 房间相关路由
+    auto roomHandler = std::make_shared<RoomHandler>(this);
+    // 创建房间
+    httpServer_.Post("/room/create", [roomHandler](const http::HttpRequest& req, http::HttpResponse* resp) {
+        roomHandler->handleCreateRoom(req, resp);
+    });
+    // 获取可用房间列表
+    httpServer_.Get("/room/list", [roomHandler](const http::HttpRequest& req, http::HttpResponse* resp) {
+        roomHandler->handleListRooms(req, resp);
+    });
+    // 加入房间
+    httpServer_.Post("/room/join", [roomHandler](const http::HttpRequest& req, http::HttpResponse* resp) {
+        roomHandler->handleJoinRoom(req, resp);
+    });
+    // 离开房间
+    httpServer_.Post("/room/leave", [roomHandler](const http::HttpRequest& req, http::HttpResponse* resp) {
+        roomHandler->handleLeaveRoom(req, resp);
+    });
+    // 落子
+    httpServer_.Post("/room/move", [roomHandler](const http::HttpRequest& req, http::HttpResponse* resp) {
+        roomHandler->handleMove(req, resp);
+    });
+    // 获取房间状态
+    httpServer_.Post("/room/status", [roomHandler](const http::HttpRequest& req, http::HttpResponse* resp) {
+        roomHandler->handleGetRoomStatus(req, resp);
     });
 }
 
@@ -94,8 +136,18 @@ std::shared_ptr<http::session::SessionManager> ExampleServer::getSessionManager(
     return sessionManager_;
 }
 
-int ExampleServer::getCurOnline() const
+int ExampleServer::getCurOnline()
 {
+    if (sessionManager_)
+    {
+        size_t currentCount = sessionManager_->getSessionCount();
+        // 更新最大在线数
+        if (currentCount > maxOnline_)
+        {
+            maxOnline_ = currentCount;
+        }
+        return currentCount;
+    }
     return 0;
 }
 
@@ -104,7 +156,21 @@ int ExampleServer::getMaxOnline() const
     return maxOnline_;
 }
 
-int ExampleServer::getUserCount() const
+int ExampleServer::getUserCount()
 {
+    // 从数据库中获取用户总数
+    try
+    {
+        auto conn = http::db::DbConnectionPool::getInstance().getConnection();
+        auto result = conn->executeQuery("SELECT COUNT(*) FROM users");
+        if (result && result->next())
+        {
+            return result->getInt(1);
+        }
+    }
+    catch (const std::exception& e)
+    {
+        // 处理异常
+    }
     return 0;
 }

@@ -396,6 +396,11 @@ CMakeFiles/simple_server.dir/WebApps/ExampleServer/src/ExampleServer.cpp.o: \
  /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/../include/handlers/LogoutHandler.h \
  /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/../include/handlers/AiGameMoveHandler.h \
  /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/../include/handlers/GameBackendHandler.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/../include/handlers/RoomHandler.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../include/ExampleServer.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../include/game/RoomManager.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/include/../include/game/Room.h \
+ /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/../include/handlers/RoomStartHandler.h \
  /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/../../../HttpServer/include/utils/MysqlUtil.h \
  /home/ubuntu/httpserver/Kama-HTTPServer/WebApps/ExampleServer/src/../../../HttpServer/include/utils/db/DbConnectionPool.h \
  /usr/include/c++/11/queue /usr/include/c++/11/bits/stl_queue.h \

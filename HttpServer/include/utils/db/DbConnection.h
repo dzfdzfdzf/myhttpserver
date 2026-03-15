@@ -77,21 +77,39 @@ private:
      // 辅助函数：递归终止条件
     void bindParams(sql::PreparedStatement*, int) {}
     
-    // 辅助函数：绑定参数
-    template<typename T, typename... Args>
-    void bindParams(sql::PreparedStatement* stmt, int index, 
-                   T&& value, Args&&... args) 
-    {
-        stmt->setString(index, std::to_string(std::forward<T>(value)));
-        bindParams(stmt, index + 1, std::forward<Args>(args)...);
-    }
-    
     // 特化 string 类型的参数绑定
     template<typename... Args>
     void bindParams(sql::PreparedStatement* stmt, int index, 
                    const std::string& value, Args&&... args) 
     {
         stmt->setString(index, value);
+        bindParams(stmt, index + 1, std::forward<Args>(args)...);
+    }
+    
+    // 特化 string&& 类型的参数绑定
+    template<typename... Args>
+    void bindParams(sql::PreparedStatement* stmt, int index, 
+                   std::string&& value, Args&&... args) 
+    {
+        stmt->setString(index, value);
+        bindParams(stmt, index + 1, std::forward<Args>(args)...);
+    }
+    
+    // 特化 string& 类型的参数绑定
+    template<typename... Args>
+    void bindParams(sql::PreparedStatement* stmt, int index, 
+                   std::string& value, Args&&... args) 
+    {
+        stmt->setString(index, value);
+        bindParams(stmt, index + 1, std::forward<Args>(args)...);
+    }
+    
+    // 辅助函数：绑定参数
+    template<typename T, typename... Args>
+    void bindParams(sql::PreparedStatement* stmt, int index, 
+                   T&& value, Args&&... args) 
+    {
+        stmt->setString(index, std::to_string(std::forward<T>(value)));
         bindParams(stmt, index + 1, std::forward<Args>(args)...);
     }
 

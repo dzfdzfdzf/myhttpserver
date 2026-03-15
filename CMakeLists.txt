@@ -32,6 +32,7 @@ file(GLOB_RECURSE HTTP_SERVER_SRC
 
 file(GLOB_RECURSE EXAMPLE_SERVER_SRC
     "${PROJECT_SOURCE_DIR}/WebApps/ExampleServer/src/*.cpp"
+    "${PROJECT_SOURCE_DIR}/WebApps/ExampleServer/src/**/*.cpp"
 )
 
 # 添加主程序文件
